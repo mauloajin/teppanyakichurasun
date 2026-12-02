@@ -1,9 +1,10 @@
+import "./google-name.css";
 import type { Metadata } from "next";
 import "./globals.css";
 
 const siteUrl = "https://teppanyakichurasun.vercel.app";
 
-export const metadata: Metadata = {
+const originalMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant | 沖縄県本部町の鉄板焼き・BBQ",
   description:
@@ -37,3 +38,5 @@ export default function RootLayout({
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"鉄板焼きダイニング 美らSUN", openGraph:{...originalMetadata.openGraph,title:"鉄板焼きダイニング 美らSUN"},twitter:{...originalMetadata.twitter,title:"鉄板焼きダイニング 美らSUN"}};

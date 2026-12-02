@@ -5,7 +5,7 @@ const googleBusinessUrl = "https://maps.app.goo.gl/9TPTcRWdWKwwBaTL7";
 const mapQuery = encodeURIComponent("鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant 沖縄県国頭郡本部町浜元189");
 
 const japaneseKeywords = [
-  "鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant",
+  "鉄板焼きダイニング 美らSUN",
   "美らSUN",
   "CHURASUN",
   "沖縄 鉄板焼き",
@@ -111,7 +111,7 @@ const japaneseKeywords = [
 ];
 
 const englishKeywords = [
-  "鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant",
+  "鉄板焼きダイニング 美らSUN",
   "Teppanyaki steak Restaurant",
   "Chura SUN Motobu",
   "CHURASUN Okinawa",
@@ -220,7 +220,7 @@ const faqs = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Restaurant",
-  name: "鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant",
+  name: "鉄板焼きダイニング 美らSUN",
   alternateName: ["CHURASUN", "Teppanyaki steak Restaurant"],
   url: "https://teppanyakichurasun.vercel.app/",
   telephone: "+81-980-43-6886",
@@ -264,9 +264,7 @@ export default function Home() {
       />
 
       <header className="site-header">
-        <a className="brand" href="#top" aria-label="鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant">
-          美らSUN
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label="鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant">{"鉄板焼きダイニング 美らSUN"}</a>
         <nav aria-label="店舗内ナビゲーション">
           <a href="#features">特徴</a>
           <a href="#info">店舗情報</a>
@@ -279,7 +277,7 @@ export default function Home() {
       <section className="hero refreshHero" id="top"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="鉄板焼きダイニング 美らSUNの店舗写真" width="1108" height="1477" fetchPriority="high" />
         <div className="hero-copy">
           <p className="eyebrow">沖縄県本部町浜元 / Teppanyaki Steak & BBQ</p>
-          <h1><small>鉄板焼きダイニング</small>美らSUN<small>CHURASUN</small></h1>
+          <h1 className="google-store-title">{"鉄板焼きダイニング 美らSUN"}</h1>
           <p className="roman">CHURASUN / Teppanyaki steak Restaurant</p>
           <p className="lead">
             国産牛ステーキ、沖縄県産車エビの海鮮コース、テラスで楽しむ予約制BBQを案内している、本部町浜元の鉄板焼きダイニングです。
@@ -375,7 +373,7 @@ export default function Home() {
           <dl className="info-list">
             <div>
               <dt>店舗名</dt>
-              <dd>鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant</dd>
+              <dd>{"鉄板焼きダイニング 美らSUN"}</dd>
             </div>
             <div>
               <dt>英語表記</dt>
@@ -506,7 +504,7 @@ export default function Home() {
       </section>
 
       <footer className="footer">
-        <p>鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant</p>
+        <p>{"鉄板焼きダイニング 美らSUN"}</p>
         <p>情報源: 公式サイト、GoogleビジネスプロフィールURL</p>
       </footer>
     <section className="refreshClosing"><p>鉄板焼きダイニング 美らSUN</p><h2>ご来店の前に。</h2><div><a href="https://teppanyakichurasun.jimdosite.com/">店舗のご案内</a><a href="tel:0980436886">電話する</a></div></section></main>
