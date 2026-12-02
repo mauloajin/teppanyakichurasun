@@ -193,22 +193,22 @@ const faqs = [
   {
     question: "予約は必要ですか？",
     answer:
-      "公式サイトではディナー鉄板焼きとBBQはいずれも予約制と案内されています。当日予約は15:00まで、BBQは午前中までの連絡が案内されています。"
+      "ディナー鉄板焼きとBBQはいずれも予約制です。当日のディナー予約は15:00まで、BBQは午前中までにご連絡ください。"
   },
   {
     question: "営業時間は確認できますか？",
     answer:
-      "公式サイトではディナーが17:00から22:00、ラストオーダー21:00、BBQが11:00から20:30と案内されています。ランチは11:00から14:00ですが休業中と掲載されています。"
+      "ディナーは17:00〜22:00（L.O.21:00）、BBQは11:00〜20:30です。ランチは休業中です。"
   },
   {
     question: "英語メニューはありますか？",
     answer:
-      "公式サイトに、英語メニューがあり、メール連絡でPDFコピーを送付できる旨の案内があります。英語対応スタッフについては確認できる情報がないため掲載していません。"
+      "英語メニューをご用意しています。PDFを希望される方はメールでお問い合わせください。"
   },
   {
     question: "どのような料理がありますか？",
     answer:
-      "国産牛サーロイン、国産牛ヒレ、沖縄県産車エビの海鮮コース、石垣牛サーロイン、山城牛ヒレ、予約制BBQなどが公式メニューに掲載されています。"
+      "国産牛サーロイン、国産牛ヒレ、沖縄県産車エビの海鮮コース、石垣牛サーロイン、山城牛ヒレ、予約制BBQなどがあります。"
   },
   {
     question: "住所と電話番号は？",
@@ -257,6 +257,7 @@ const jsonLd = {
 export default function Home() {
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",mainEntity:faqs.map(faq=>({"@type":"Question",name:faq.question,acceptedAnswer:{"@type":"Answer",text:faq.answer}}))}) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -275,10 +276,10 @@ export default function Home() {
         </nav>
       </header>
 
-      <section className="hero" id="top">
+      <section className="hero refreshHero" id="top"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="鉄板焼きダイニング 美らSUNの店舗写真" width="1108" height="1477" fetchPriority="high" />
         <div className="hero-copy">
           <p className="eyebrow">沖縄県本部町浜元 / Teppanyaki Steak & BBQ</p>
-          <h1>鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant</h1>
+          <h1><small>鉄板焼きダイニング</small>美らSUN<small>CHURASUN</small></h1>
           <p className="roman">CHURASUN / Teppanyaki steak Restaurant</p>
           <p className="lead">
             国産牛ステーキ、沖縄県産車エビの海鮮コース、テラスで楽しむ予約制BBQを案内している、本部町浜元の鉄板焼きダイニングです。
@@ -313,7 +314,7 @@ export default function Home() {
       <section className="section" id="features">
         <div className="section-heading">
           <p className="eyebrow">Features</p>
-          <h2>公式情報で確認できる特徴</h2>
+          <h2>美らSUNについて</h2>
         </div>
         <div className="feature-grid">
           <article>
@@ -341,12 +342,12 @@ export default function Home() {
             </p>
           </article>
         </div>
-      </section>
+      </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="鉄板焼きダイニング 美らSUNの料理・店内写真" width="1108" height="1477" loading="lazy" /><figcaption>鉄板焼きダイニング 美らSUN</figcaption></figure>
 
       <section className="section menu-section">
         <div className="section-heading">
           <p className="eyebrow">Menu Notes</p>
-          <h2>公式メニュー掲載内容</h2>
+          <h2>料理・コース</h2>
         </div>
         <div className="menu-list">
           <div>
@@ -508,6 +509,6 @@ export default function Home() {
         <p>鉄板焼きダイニング 美らSUN｜Teppanyaki steak Restaurant</p>
         <p>情報源: 公式サイト、GoogleビジネスプロフィールURL</p>
       </footer>
-    </main>
+    <section className="refreshClosing"><p>鉄板焼きダイニング 美らSUN</p><h2>ご来店の前に。</h2><div><a href="https://teppanyakichurasun.jimdosite.com/">店舗のご案内</a><a href="tel:0980436886">電話する</a></div></section></main>
   );
 }
